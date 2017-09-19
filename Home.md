@@ -4,11 +4,11 @@ Welcome to the pricklies-trip wiki!
 ```
 ##################
 echo "Update cmake"
-mkdir -p ~/gits/github
-pushd ~/gits/github
+mkdir -p /localfolder/github
+pushd /localfolder/github
 git clone https://github.com/Kitware/CMake.git
 cd CMake
-./bootstrap --prefix ~/bin && make && make install
+./bootstrap --prefix=~/bin && make && make install
 popd
 ```
 
