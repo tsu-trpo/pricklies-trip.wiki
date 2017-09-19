@@ -14,5 +14,5 @@ popd
 
 После этого добавить в .bashrc:
 ```
-export PATH="~/bin/....:$PATH"
+export PATH="~/bin/bin:$PATH"
 ```
